@@ -27,4 +27,4 @@ I used Generative AI tools, as a learning and support resource throughout these 
 
 ## Link to the Project Notebooks<br>
 
-[View Project Notebooks on Google Drive]([[PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/u/0/my-drive)])
+View Project Notebooks on Google Drive : https://drive.google.com/drive/u/0/folders/1Z1hrTbgc6uIEA6AePba3I4L083Gy7Seo
